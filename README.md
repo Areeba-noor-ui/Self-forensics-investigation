@@ -211,7 +211,7 @@ The complete investigation, including evidence examination, timeline reconstruct
 
 ### 📑 Windows Self-Forensics Investigation Report
 
-**[⬇️ View Full Investigation Report (PDF)](report/Self-Forensics-Investigation-Report.pdf)**
+
 
 </div>
 
